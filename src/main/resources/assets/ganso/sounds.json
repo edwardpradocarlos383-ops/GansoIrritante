@@ -1,0 +1,7 @@
+{
+  "quack":   { "sounds": [ { "name": "minecraft:entity.chicken.hurt", "type": "event", "pitch": 0.6 } ] },
+  "comer":   { "sounds": [ { "name": "minecraft:entity.generic.eat", "type": "event" } ] },
+  "creeper": { "sounds": [ { "name": "minecraft:entity.creeper.primed", "type": "event" } ] },
+  "quebrou": { "sounds": [ { "name": "minecraft:entity.item.break", "type": "event" } ] },
+  "tnt":     { "sounds": [ { "name": "minecraft:entity.tnt.primed", "type": "event" } ] }
+}
